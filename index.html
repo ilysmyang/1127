@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FCE8EC">
+<title>A Little Surprise ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 24px 0;
+  background: #FCE8EC;
+  color: #A85F75;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.container {
+  position: relative;
+  width: 90%;
+  max-width: 480px;
+  padding: 35px 25px;
+  text-align: center;
+  background: #FFF9F5;
+  border: 1px solid #F3D5DD;
+  border-radius: 25px;
+  box-shadow: 0 15px 45px rgba(181, 104, 130, .12);
+  animation: appear 1.2s ease;
+  z-index: 2;
+  margin: auto;
+}
+
+.hearts {
+  color: #D9869C;
+  letter-spacing: 7px;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+#countdownPage h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 8vw, 48px);
+  font-weight: 400;
+  line-height: 1.3;
+  color: #B66B82;
+}
+
+#countdownPage h1 span {
+  font-style: italic;
+  color: #D58AA0;
+}
+
+.subtitle {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: #A77B86;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 18px 0 30px;
+}
+
+.year {
+  font-family: 'Playfair Display', serif;
+  font-size: 65px;
+  color: #D58AA0;
+  margin-bottom: 20px;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  margin-bottom: 25px;
+}
+
+.time-box {
+  background: #F9E5EA;
+  border-radius: 13px;
+  padding: 17px 4px;
+}
+
+.number {
+  font-size: clamp(24px, 6vw, 35px);
+  font-weight: 500;
+  color: #B66B82;
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  margin-top: 7px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #BC8392;
+}
+
+.date {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #B77D8D;
+  margin-bottom: 25px;
+}
+
+#countdownPage .envelope {
+  width: 90px;
+  height: 65px;
+  margin: 0 auto 18px;
+  background: #F3CCD7;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.footer {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: #B77D8D;
+  line-height: 1.8;
+}
+
+.open-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #E9B7C5;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.open-link:hover {
+  background: #CC8298;
+  transform: translateY(-2px);
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #D98BA0;
+  opacity: .45;
+  animation: rise linear infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(30deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 380px) {
+  .container { padding: 28px 16px; }
+  .countdown { gap: 5px; }
+  .time-box { padding: 14px 2px; }
+}
+
+
+/* Letter page styles */
+
+:root{--paper:#fffaf5;--red:#b30d18;--ink:#171313;--pink:#efd8d1}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:Georgia,serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(#d9bdb2 .7px,transparent .7px);background-size:13px 13px}
+.heart{position:fixed;color:var(--red);font-family:Arial;animation:float 7s ease-in-out infinite;opacity:.85;pointer-events:none}
+.heart:nth-child(1){left:8%;top:18%;font-size:24px}.heart:nth-child(2){right:10%;top:26%;font-size:18px;animation-delay:1s}.heart:nth-child(3){left:15%;bottom:16%;font-size:17px;animation-delay:2s}.heart:nth-child(4){right:16%;bottom:13%;font-size:25px;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-16px) rotate(10deg)}}
+main{min-height:100vh;display:grid;place-items:center;padding:36px 18px;position:relative}
+.stage{width:min(100%,520px);text-align:center}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:.22em;color:#9a6963;margin-bottom:25px}
+.envelope-wrap{height:300px;position:relative;display:grid;place-items:center;cursor:pointer;outline:none}
+#letterPage .envelope{position:absolute;bottom:25px;width:min(350px,88vw);height:205px;background:#e8c5bb;border-radius:5px;box-shadow:0 18px 38px #744d4020;z-index:2}
+#letterPage .envelope:before{content:"";position:absolute;inset:0;background:#f0d7ce;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:5px;z-index:3}
+.flap{position:absolute;bottom:128px;width:min(350px,88vw);height:105px;background:#d9aaa0;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;z-index:5}
+.seal{position:absolute;bottom:102px;left:50%;transform:translateX(-50%);width:48px;height:48px;border-radius:50%;background:var(--red);color:white;display:grid;place-items:center;font:24px Georgia;z-index:6;box-shadow:0 3px 8px #70242a30;transition:opacity .3s}
+.envelope-label{position:absolute;bottom:48px;z-index:7;font:14px Arial,sans-serif;letter-spacing:.12em;color:#8c5653}
+.letter{position:absolute;bottom:44px;width:min(315px,80vw);height:220px;background:#fff;border:1px solid #eaded6;box-shadow:0 4px 18px #6b45321c;z-index:1;display:grid;place-items:center;transition:transform 1s cubic-bezier(.2,.8,.2,1),height 1s,bottom 1s}
+.letter-inner{font-size:22px;font-style:italic;color:#9d5558}
+.open .flap{transform:rotateX(180deg);z-index:1}.open .seal{opacity:0}.open .letter{bottom:80px;transform:translateY(-105px);height:250px;z-index:4}
+.open .envelope-label{opacity:0}
+.instruction{font:14px Arial,sans-serif;color:#997d75;margin-top:5px}
+.pages{display:none;margin:34px auto 0;max-width:440px;opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.open+.instruction+.pages{display:block}
+.opened .pages{opacity:1;transform:none}
+.page-frame{background:#fff;border:1px solid #eaded6;padding:7px;box-shadow:0 12px 35px #6b45321a;border-radius:2px}
+.page-frame img{display:block;width:100%;height:auto}
+.page-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin:17px 0 0;font:13px Arial,sans-serif;color:#8d625d}
+button{border:1px solid #c99b91;background:#fffaf5;color:#804d4d;border-radius:22px;padding:10px 17px;font:13px Arial,sans-serif;cursor:pointer}
+button:hover{background:#f5e5df}
+.music{display:flex;align-items:center;justify-content:center;gap:10px;margin:24px auto 0;font:12px Arial,sans-serif;color:#98766e}
+.music-note{font-size:17px;color:var(--red)}
+.footer{font:12px Arial,sans-serif;color:#b18f87;margin-top:22px}
+@media(max-width:420px){#letterPage .envelope-wrap{height:270px}#letterPage .envelope{height:180px}.flap{bottom:113px}.seal{bottom:88px}.envelope-label{bottom:42px}.letter{bottom:36px}.open .letter{bottom:70px}.pages{margin-top:24px}}
+
+
+/* Keep the letter hidden until the countdown reaches zero. */
+[hidden] { display: none !important; }
+body.letter-mode {
+  display: block;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+body.letter-mode:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .28;
+  background-image: radial-gradient(#d9bdb2 .7px,transparent .7px);
+  background-size: 13px 13px;
+}
+body.letter-mode .heart {
+  position: fixed;
+  bottom: auto;
+  animation: float 7s ease-in-out infinite;
+}
+#letterPage main { position: relative; z-index: 1; width: 100%; min-height: 100vh; padding: 36px 18px; display: grid; place-items: start center; }
+#letterPage .stage { width: min(100%, 520px); margin: 0 auto; }
+#letterPage .page-frame { width: 100%; }
+#letterPage .page-frame img { max-width: 100%; }
+#letterPage .pages { display: none; }
+#letterPage .opened .pages { display: block; }
+#letterPage .music-status {
+  display: block;
+  min-height: 1em;
+  margin-top: 7px;
+  font: 11px Arial,sans-serif;
+  color: #98766e;
+}
+</style>
+</head>
+<body>
+
+<section id="countdownPage">
+<div class="container">
+
+  <div class="hearts">♥ ♥ ♥ ♥</div>
+
+  <h1>
+    A little surprise<br>
+    <span>is waiting for you...</span>
+  </h1>
+
+  <p class="subtitle">
+    I've been counting down to this moment.
+    Something special is waiting for you. ♡
+  </p>
+
+  <div class="year">2027 ♡</div>
+
+  <div class="countdown">
+
+    <div class="time-box">
+      <div class="number" id="days">00</div>
+      <div class="label">DAYS</div>
+    </div>
+
+    <div class="time-box">
+      <div class="number" id="hours">00</div>
+      <div class="label">HOURS</div>
+    </div>
+
+    <div class="time-box">
+      <div class="number" id="minutes">00</div>
+      <div class="label">MINUTES</div>
+    </div>
+
+    <div class="time-box">
+      <div class="number" id="seconds">00</div>
+      <div class="label">SECONDS</div>
+    </div>
+
+  </div>
+
+  <div class="date">
+    JANUARY 01, 2027 · 12:00 AM PHT
+  </div>
+
+  <div class="envelope">💌</div>
+
+  <p class="footer" id="message">
+    Made with love, just for you ♡
+  </p>
+
+  <p class="footer" style="margin-top:18px;">
+    Your surprise will open when the countdown ends ♡
+  </p>
+
+</div>
+</section>
+
+<section id="letterPage" hidden>
+<main>
+<section class="stage">
+<div class="eyebrow">happy 2nd anniversary!</div>
+<div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open your letter">
+  <div class="letter"><div class="letter-inner">yang</div></div>
+  <div class="envelope"></div><div class="flap"></div><div class="seal">♥</div>
+  <div class="envelope-label">OPEN ME</div>
+</div>
+<div class="instruction" id="instruction">Tap the envelope to open your letter</div>
+<section class="pages" id="pages" aria-live="polite">
+  <div class="page-frame"><img id="pageImage" src="letter-page-1.webp" alt="Anniversary letter page 1"></div>
+  <div class="page-controls">
+    <button id="prev" type="button" disabled>← Previous</button>
+    <span id="pageCount">1 / 2</span>
+    <button id="next" type="button">Next →</button>
+  </div>
+</section>
+<div class="music">
+  <span class="music-note">♫</span>
+  <button id="musicButton" type="button">Daylight - Taylor Swift</button><span id="musicStatus" class="music-status" aria-live="polite"></span>
+</div>
+<audio id="song" src="music.mp3" loop preload="auto"></audio>
+<div class="footer">Made with love, just for you ♡</div>
+</section>
+</main>
+</section>
+
+<script>
+// Countdown target: January 1, 2027 at midnight Philippine time.
+const target = new Date("2027-01-01T00:00:00+08:00").getTime();
+const countdownPage = document.getElementById("countdownPage");
+const letterPage = document.getElementById("letterPage");
+let letterShown = false;
+
+function updateCountdown() {
+  const difference = target - Date.now();
+
+  if (difference <= 0) {
+    document.getElementById("message").textContent = "It's finally time! ♡";
+
+    if (!letterShown) {
+      letterShown = true;
+      countdownPage.hidden = true;
+      letterPage.hidden = false;
+      document.body.classList.add("letter-mode");
+    }
+    return;
+  }
+
+  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((difference / (1000 * 60)) % 60);
+  const seconds = Math.floor((difference / 1000) % 60);
+
+  document.getElementById("days").textContent = String(days).padStart(2, "0");
+  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Floating hearts on the countdown page.
+function createCountdownHeart() {
+  if (letterShown) return;
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.textContent = Math.random() > 0.5 ? "♡" : "♥";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (12 + Math.random() * 18) + "px";
+  heart.style.animationDuration = (5 + Math.random() * 6) + "s";
+  countdownPage.appendChild(heart);
+  setTimeout(() => heart.remove(), 11000);
+}
+setInterval(createCountdownHeart, 700);
+
+// Letter page: envelope, two-page navigation, and music.
+const envelope = document.getElementById("envelope");
+const stage = document.querySelector("#letterPage .stage");
+const instruction = document.getElementById("instruction");
+const pages = document.getElementById("pages");
+let opened = false;
+let page = 1;
+
+function openLetter() {
+  if (opened) return;
+  opened = true;
+  envelope.classList.add("open");
+  stage.classList.add("opened");
+  instruction.textContent = "araw-araw kitang pipiliin";
+
+  const song = document.getElementById("song");
+  song.volume = 0.5;
+  song.play().then(() => {
+    document.getElementById("musicButton").textContent = "Pause music";
+    document.getElementById("musicStatus").textContent = "Now playing ♡";
+  }).catch(() => {
+    document.getElementById("musicStatus").textContent = "Tap the music button to play ♡";
+  });
+
+  setTimeout(() => pages.scrollIntoView({behavior: "smooth", block: "nearest"}), 650);
+}
+
+envelope.addEventListener("click", openLetter);
+envelope.addEventListener("keydown", event => {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    openLetter();
+  }
+});
+
+const pageImage = document.getElementById("pageImage");
+const pageCount = document.getElementById("pageCount");
+function showPage(number) {
+  page = number;
+  pageImage.src = number === 1 ? "letter-page-1.webp" : "letter-page-2.webp";
+  pageImage.alt = `Anniversary letter page ${number}`;
+  pageCount.textContent = number + " / 2";
+  document.getElementById("prev").disabled = number === 1;
+  document.getElementById("next").disabled = number === 2;
+}
+document.getElementById("prev").onclick = () => showPage(1);
+document.getElementById("next").onclick = () => showPage(2);
+
+const song = document.getElementById("song");
+const musicButton = document.getElementById("musicButton");
+const musicStatus = document.getElementById("musicStatus");
+musicButton.onclick = async () => {
+  try {
+    if (song.paused) {
+      await song.play();
+      musicButton.textContent = "Pause music";
+      musicStatus.textContent = "Now playing ♡";
+    } else {
+      song.pause();
+      musicButton.textContent = "Play our song";
+      musicStatus.textContent = "Paused";
+    }
+  } catch (error) {
+    musicStatus.textContent = "Please make sure music.mp3 is uploaded.";
+  }
+};
+song.addEventListener("ended", () => {
+  musicButton.textContent = "Play our song";
+  musicStatus.textContent = "";
+});
+</script>
+</body>
+</html>
